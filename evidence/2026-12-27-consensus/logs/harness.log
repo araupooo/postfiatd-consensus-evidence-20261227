@@ -1,0 +1,59 @@
+PASS close/normal got=True want=True
+PASS close/min-close got=False want=False
+PASS close/half-prev-round got=False want=False
+PASS close/idle-not-yet got=False want=False
+PASS close/idle-reached got=True want=True
+PASS close/others-majority got=True want=True
+PASS close/others-half-only got=False want=False
+PASS close/unexpected-times got=True want=True
+PASS reached/70pct got=True want=True
+PASS reached/60pct got=False want=False
+PASS reached/66-floor got=False want=False
+PASS reached/count-self-fail got=False want=False
+PASS reached/alone-after-max got=True want=True
+PASS reached/alone-before-max got=False want=False
+PASS reached/stalled got=True want=True
+PASS consensus/too-early got='No' want='No'
+PASS consensus/yes got='Yes' want='Yes'
+PASS consensus/no got='No' want='No'
+PASS consensus/moved-on got='MovedOn' want='MovedOn'
+PASS consensus/expired got='Expired' want='Expired'
+PASS consensus/few-proposers-fast got='No' want='No'
+PASS consensus/few-proposers-later got='Yes' want='Yes'
+PASS consensus/stalled-yes got='Yes' want='Yes'
+PASS avalanche/init-hold got=[50, None] want=[50, None]
+PASS avalanche/init-to-mid got=[65, 'mid'] want=[65, 'mid']
+PASS avalanche/min-rounds got=[50, None] want=[50, None]
+PASS avalanche/mid-to-late got=[70, 'late'] want=[70, 'late']
+PASS avalanche/late-hold got=[70, None] want=[70, None]
+PASS avalanche/late-to-stuck got=[95, 'stuck'] want=[95, 'stuck']
+PASS avalanche/stuck-loops got=[95, None] want=[95, None]
+PASS dispute/no-nays-early got=[False, True] want=[False, True]
+PASS dispute/no-yays-early got=[False, False] want=[False, False]
+PASS dispute/flip-yes got=[True, True] want=[True, True]
+PASS dispute/flip-no got=[True, False] want=[True, False]
+PASS dispute/weight-eq-required got=[False, False] want=[False, False]
+PASS dispute/observing-majority got=[True, True] want=[True, True]
+PASS needed/5-at-70 got=3 want=3
+PASS needed/4-at-75-ct got=3 want=3
+PASS needed/floor-to-one got=1 want=1
+PASS time/round-down got=90 want=90
+PASS time/round-midway-up got=120 want=120
+PASS time/eff-prior-plus-one got=96 want=96
+PASS time/eff-rounded got=210 want=210
+PASS time/resolution-finer-on-disagree got=60 want=60
+PASS time/resolution-coarser-on-agree-8 got=20 want=20
+PASS time/resolution-hold got=30 want=30
+PASS proposal/join-then-change got=2 want=2
+PASS proposal/bow-out got=4294967295 want=4294967295
+PASS proposal/no-increment-after-bow got=4294967295 want=4294967295
+PASS validation/current got=True want=True
+PASS validation/too-early-sign got=False want=False
+PASS validation/stale-seen got=False want=False
+PASS validation/seq-increasing got=[True, True, False] want=[True, True, False]
+PASS validation/seq-reset-after-expiry got=[True, True] want=[True, True]
+PASS converge/half-of-prev got=50 want=50
+PASS converge/min-time-floor got=50 want=50
+HARNESS PASS: 56/56 cases passed
+digest: b7c69092d6c817c77a87770010d932a676acf9ba6a669586cfd54b8e120b8641
+synthetic model only; postfiatd was not executed

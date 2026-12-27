@@ -1,0 +1,437 @@
+{
+  "cases": [
+    {
+      "got": true,
+      "name": "close/normal",
+      "pass": true,
+      "want": true
+    },
+    {
+      "got": false,
+      "name": "close/min-close",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": false,
+      "name": "close/half-prev-round",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": false,
+      "name": "close/idle-not-yet",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": true,
+      "name": "close/idle-reached",
+      "pass": true,
+      "want": true
+    },
+    {
+      "got": true,
+      "name": "close/others-majority",
+      "pass": true,
+      "want": true
+    },
+    {
+      "got": false,
+      "name": "close/others-half-only",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": true,
+      "name": "close/unexpected-times",
+      "pass": true,
+      "want": true
+    },
+    {
+      "got": true,
+      "name": "reached/70pct",
+      "pass": true,
+      "want": true
+    },
+    {
+      "got": false,
+      "name": "reached/60pct",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": false,
+      "name": "reached/66-floor",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": false,
+      "name": "reached/count-self-fail",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": true,
+      "name": "reached/alone-after-max",
+      "pass": true,
+      "want": true
+    },
+    {
+      "got": false,
+      "name": "reached/alone-before-max",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": true,
+      "name": "reached/stalled",
+      "pass": true,
+      "want": true
+    },
+    {
+      "got": "No",
+      "name": "consensus/too-early",
+      "pass": true,
+      "want": "No"
+    },
+    {
+      "got": "Yes",
+      "name": "consensus/yes",
+      "pass": true,
+      "want": "Yes"
+    },
+    {
+      "got": "No",
+      "name": "consensus/no",
+      "pass": true,
+      "want": "No"
+    },
+    {
+      "got": "MovedOn",
+      "name": "consensus/moved-on",
+      "pass": true,
+      "want": "MovedOn"
+    },
+    {
+      "got": "Expired",
+      "name": "consensus/expired",
+      "pass": true,
+      "want": "Expired"
+    },
+    {
+      "got": "No",
+      "name": "consensus/few-proposers-fast",
+      "pass": true,
+      "want": "No"
+    },
+    {
+      "got": "Yes",
+      "name": "consensus/few-proposers-later",
+      "pass": true,
+      "want": "Yes"
+    },
+    {
+      "got": "Yes",
+      "name": "consensus/stalled-yes",
+      "pass": true,
+      "want": "Yes"
+    },
+    {
+      "got": [
+        50,
+        null
+      ],
+      "name": "avalanche/init-hold",
+      "pass": true,
+      "want": [
+        50,
+        null
+      ]
+    },
+    {
+      "got": [
+        65,
+        "mid"
+      ],
+      "name": "avalanche/init-to-mid",
+      "pass": true,
+      "want": [
+        65,
+        "mid"
+      ]
+    },
+    {
+      "got": [
+        50,
+        null
+      ],
+      "name": "avalanche/min-rounds",
+      "pass": true,
+      "want": [
+        50,
+        null
+      ]
+    },
+    {
+      "got": [
+        70,
+        "late"
+      ],
+      "name": "avalanche/mid-to-late",
+      "pass": true,
+      "want": [
+        70,
+        "late"
+      ]
+    },
+    {
+      "got": [
+        70,
+        null
+      ],
+      "name": "avalanche/late-hold",
+      "pass": true,
+      "want": [
+        70,
+        null
+      ]
+    },
+    {
+      "got": [
+        95,
+        "stuck"
+      ],
+      "name": "avalanche/late-to-stuck",
+      "pass": true,
+      "want": [
+        95,
+        "stuck"
+      ]
+    },
+    {
+      "got": [
+        95,
+        null
+      ],
+      "name": "avalanche/stuck-loops",
+      "pass": true,
+      "want": [
+        95,
+        null
+      ]
+    },
+    {
+      "got": [
+        false,
+        true
+      ],
+      "name": "dispute/no-nays-early",
+      "pass": true,
+      "want": [
+        false,
+        true
+      ]
+    },
+    {
+      "got": [
+        false,
+        false
+      ],
+      "name": "dispute/no-yays-early",
+      "pass": true,
+      "want": [
+        false,
+        false
+      ]
+    },
+    {
+      "got": [
+        true,
+        true
+      ],
+      "name": "dispute/flip-yes",
+      "pass": true,
+      "want": [
+        true,
+        true
+      ]
+    },
+    {
+      "got": [
+        true,
+        false
+      ],
+      "name": "dispute/flip-no",
+      "pass": true,
+      "want": [
+        true,
+        false
+      ]
+    },
+    {
+      "got": [
+        false,
+        false
+      ],
+      "name": "dispute/weight-eq-required",
+      "pass": true,
+      "want": [
+        false,
+        false
+      ]
+    },
+    {
+      "got": [
+        true,
+        true
+      ],
+      "name": "dispute/observing-majority",
+      "pass": true,
+      "want": [
+        true,
+        true
+      ]
+    },
+    {
+      "got": 3,
+      "name": "needed/5-at-70",
+      "pass": true,
+      "want": 3
+    },
+    {
+      "got": 3,
+      "name": "needed/4-at-75-ct",
+      "pass": true,
+      "want": 3
+    },
+    {
+      "got": 1,
+      "name": "needed/floor-to-one",
+      "pass": true,
+      "want": 1
+    },
+    {
+      "got": 90,
+      "name": "time/round-down",
+      "pass": true,
+      "want": 90
+    },
+    {
+      "got": 120,
+      "name": "time/round-midway-up",
+      "pass": true,
+      "want": 120
+    },
+    {
+      "got": 96,
+      "name": "time/eff-prior-plus-one",
+      "pass": true,
+      "want": 96
+    },
+    {
+      "got": 210,
+      "name": "time/eff-rounded",
+      "pass": true,
+      "want": 210
+    },
+    {
+      "got": 60,
+      "name": "time/resolution-finer-on-disagree",
+      "pass": true,
+      "want": 60
+    },
+    {
+      "got": 20,
+      "name": "time/resolution-coarser-on-agree-8",
+      "pass": true,
+      "want": 20
+    },
+    {
+      "got": 30,
+      "name": "time/resolution-hold",
+      "pass": true,
+      "want": 30
+    },
+    {
+      "got": 2,
+      "name": "proposal/join-then-change",
+      "pass": true,
+      "want": 2
+    },
+    {
+      "got": 4294967295,
+      "name": "proposal/bow-out",
+      "pass": true,
+      "want": 4294967295
+    },
+    {
+      "got": 4294967295,
+      "name": "proposal/no-increment-after-bow",
+      "pass": true,
+      "want": 4294967295
+    },
+    {
+      "got": true,
+      "name": "validation/current",
+      "pass": true,
+      "want": true
+    },
+    {
+      "got": false,
+      "name": "validation/too-early-sign",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": false,
+      "name": "validation/stale-seen",
+      "pass": true,
+      "want": false
+    },
+    {
+      "got": [
+        true,
+        true,
+        false
+      ],
+      "name": "validation/seq-increasing",
+      "pass": true,
+      "want": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "got": [
+        true,
+        true
+      ],
+      "name": "validation/seq-reset-after-expiry",
+      "pass": true,
+      "want": [
+        true,
+        true
+      ]
+    },
+    {
+      "got": 50,
+      "name": "converge/half-of-prev",
+      "pass": true,
+      "want": 50
+    },
+    {
+      "got": 50,
+      "name": "converge/min-time-floor",
+      "pass": true,
+      "want": 50
+    }
+  ],
+  "digest": "b7c69092d6c817c77a87770010d932a676acf9ba6a669586cfd54b8e120b8641",
+  "overall_pass": true,
+  "passed": 56,
+  "synthetic": true,
+  "total": 56
+}
